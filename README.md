@@ -28,6 +28,17 @@ The source photograph remains the only visual reference. The abstract panel is d
 - one very small English title
 - quiet and restrained editorial character
 
+## Examples
+
+These completed editorial examples show the intended relationship between the preserved photograph, the restrained watercolor memory panel, and the small poetic title.
+
+| | | |
+|---|---|---|
+| ![Two at the Water](assets/examples/01-two-at-the-water.jpg) | ![Still Blue Anchorage](assets/examples/02-still-blue-anchorage.jpg) | ![Snow Above the Lake](assets/examples/03-snow-above-the-lake.jpg) |
+| ![Autumn on the Wall](assets/examples/04-autumn-on-the-wall.jpg) | ![White Tower Blue Sky](assets/examples/05-white-tower-blue-sky.jpg) | ![Harbor Afterglow](assets/examples/06-harbor-afterglow.jpg) |
+
+The examples are visual references only. Do not reuse their subjects, compositions, colors, or titles when processing a different source photograph.
+
 ## Installation
 
 Copy or clone this repository into the Codex skills directory:
@@ -61,9 +72,13 @@ photo-ink-echo/
 │   └── photo-abstract-editorial-prompt.en.md
 └── assets/
     └── examples/
+        ├── 01-two-at-the-water.jpg
+        ├── 02-still-blue-anchorage.jpg
+        ├── 03-snow-above-the-lake.jpg
+        ├── 04-autumn-on-the-wall.jpg
+        ├── 05-white-tower-blue-sky.jpg
+        └── 06-harbor-afterglow.jpg
 ```
-
-The `assets/examples/` directory is intentionally empty until publishable, rights-cleared example images are available.
 
 ## Core Principles
 
@@ -81,6 +96,8 @@ The `assets/examples/` directory is intentionally empty until publishable, right
 Before publishing a public repository, inspect every file and example image for personal information, credentials, private computer paths, private file names, hidden metadata, and EXIF GPS data.
 
 Only include example images when the repository owner has the right to publish them.
+
+The published examples use descriptive filenames and have been re-encoded without EXIF, GPS, or embedded color-profile metadata.
 
 ## Credits and License
 
