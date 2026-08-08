@@ -1,0 +1,91 @@
+# Photo Ink Echo
+
+A customized Codex Skill for creating restrained photography-and-watercolor editorial compositions.
+
+This version emphasizes small abstract motifs, generous negative space, transparent watercolor, simplified visual relationships, quiet typography, and a restrained editorial atmosphere.
+
+## What It Does
+
+The skill transforms a photograph into a vertical composition containing:
+
+- the original photograph
+- a minimal abstract watercolor panel
+- one poetic English title
+
+The source photograph remains the only visual reference. The abstract panel is derived from its real colors, spatial relationships, silhouette, structural rhythm, and visual hierarchy.
+
+## Visual Direction
+
+- fixed 9:16 vertical format
+- strict 1:1 upper and lower split
+- original photograph preserved in the upper half
+- warm ivory lower panel
+- small abstract motif and strong negative space
+- transparent watercolor treatment
+- simplified subject representation
+- no auxiliary construction lines or perspective guides
+- no large opaque color masses
+- one very small English title
+- quiet and restrained editorial character
+
+## Installation
+
+Copy or clone this repository into the Codex skills directory:
+
+```bash
+mkdir -p ~/.codex/skills
+cd ~/.codex/skills
+git clone https://github.com/zhouaria28-cloud/photo-ink-echo.git
+```
+
+Open a new Codex session and upload a photograph.
+
+Example request:
+
+```text
+Use photo-ink-echo to transform this photograph into a restrained photo and watercolor editorial composition.
+```
+
+## Repository Structure
+
+```text
+photo-ink-echo/
+├── README.md
+├── SKILL.md
+├── LICENSE
+├── .gitignore
+├── agents/
+│   └── openai.yaml
+├── references/
+│   ├── photo-abstract-editorial-prompt.zh-CN.md
+│   └── photo-abstract-editorial-prompt.en.md
+└── assets/
+    └── examples/
+```
+
+The `assets/examples/` directory is intentionally empty until publishable, rights-cleared example images are available.
+
+## Core Principles
+
+1. The uploaded photograph is the only visual source.
+2. Keep the photographic region faithful to the original.
+3. Make every major abstract element traceable to a real feature in the photograph.
+4. Keep the abstract motif small and visually restrained.
+5. Treat negative space as part of the composition.
+6. Exclude auxiliary lines and diagrammatic guides.
+7. Keep the watercolor treatment light and transparent.
+8. Keep typography minimal.
+
+## Privacy
+
+Before publishing a public repository, inspect every file and example image for personal information, credentials, private computer paths, private file names, hidden metadata, and EXIF GPS data.
+
+Only include example images when the repository owner has the right to publish them.
+
+## Credits and License
+
+This project was inspired by [`photo-abstract-editorial`](https://github.com/ZzzLc0405/photo-abstract-editorial) by ZzzLc0405 and adds custom rules for composition, watercolor abstraction, motif scale, negative space, typography, color treatment, and visual restraint.
+
+As of the repository preparation date, the upstream repository does not expose a `LICENSE` file through GitHub. This repository therefore does not redistribute upstream example assets or unchanged source files.
+
+The original material in this repository is released under the [MIT License](LICENSE), copyright 2026 zhouaria28-cloud. The MIT License applies only to content the repository owner has the right to license; it does not grant rights to third-party material.

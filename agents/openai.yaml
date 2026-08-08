@@ -1,0 +1,4 @@
+interface:
+  display_name: "Photo Ink Echo"
+  short_description: "Create quiet photo and watercolor editorials"
+  default_prompt: "Use $photo-ink-echo to transform this photograph into a restrained 9:16 photo and watercolor editorial composition."
