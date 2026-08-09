@@ -14,7 +14,7 @@ Crop only when necessary to fit the upper half while preserving the main subject
 
 Use a clean warm ivory or soft off-white background with only a subtle fine-art watercolor-paper texture.
 
-Preserve generous negative space. Place a small, compact abstract watercolor motif near the visual center. Keep it restrained and limit its footprint in the lower panel.
+Preserve expansive negative space. Place a tiny, airy, lightly fragmented watercolor motif near the visual center. Keep every fragment inside one small invisible envelope rather than scattering marks across the panel.
 
 ## Abstraction
 
@@ -29,7 +29,7 @@ Derive the motif directly from the source photograph. Extract only the most mean
 - vessel shape or floral structure
 - human gesture or object arrangement
 
-Retain approximately three to six essential elements. Keep the treatment abstract and do not recreate the full scene. Preserve enough recognition through simplified form and color.
+Retain approximately two to four visual anchors: one primary silhouette, gesture, or spatial axis plus one to three necessary color, rhythm, horizon, or reflection relationships. Do not recreate the full scene. Let recognition come from one decisive clue rather than descriptive completeness.
 
 ## Watercolor Treatment
 
@@ -51,15 +51,27 @@ Avoid:
 
 Do not add supporting diagrammatic lines behind or around the motif.
 
+## Light, Fragmented, Pale
+
+- Allow contours to remain open, interrupted, missing, bleeding, or partially dissolved.
+- Use a few pale fragments, wash remnants, and incomplete color layers around one central anchor.
+- Keep most color low-saturation, low-contrast, and highly transparent; reserve at most one darker accent.
+- Remove secondary scenery, repeated detail, literal texture, and redundant color.
+- Do not fill the empty area with random splatter, decorative dots, or scattered blocks.
+- If the motif reads as a complete miniature watercolor scene, simplify and fade it again.
+- Prefer absence over explanation and translucency over coverage.
+
 ## Motif Scale
 
-Keep the motif intentionally small and preserve strong negative space. It should resemble a visual memory, compact art imprint, or small watercolor emblem.
+Keep the motif deliberately tiny. Aim for an envelope approximately 25–35% of the canvas width and approximately 10–16% of the total canvas height. Rarely exceed 38% of the canvas width.
+
+Leave roughly 75–85% of the lower panel visually untouched. The result should resemble a faint visual memory, small art imprint, or watercolor echo rather than a second complete illustration.
 
 When uncertain, reduce the motif size and retain more empty space.
 
 ## Color
 
-Use only colors traceable to the photograph. Select approximately three to five dominant or meaningful color families and adjust saturation according to the source atmosphere.
+Use only colors traceable to the photograph. Select approximately two to four dominant or meaningful color families and render most of them paler and more transparent than the source.
 
 For quiet or solemn images, favor charcoal, dark brown, amber orange, muted blue, warm neutrals, and restrained accents. Do not automatically make purple dominant.
 
@@ -84,8 +96,8 @@ Do not generate additional text, subtitles, labels, metadata, signatures, waterm
 1. The source photograph is the only content source.
 2. Preserve the photographic truth of the upper half.
 3. Make every major abstract element traceable to a real feature in the source image.
-4. Keep the motif small.
-5. Preserve generous negative space.
+4. Keep the motif deliberately tiny.
+5. Preserve roughly 75–85% visual emptiness in the lower panel.
 6. Do not use auxiliary lines.
 7. Avoid large heavy opaque color masses.
-8. Maintain a quiet, minimal, refined editorial character.
+8. Maintain a light, fragmented, pale, sparse, and refined editorial character.

@@ -2,7 +2,7 @@
 
 A customized Codex Skill for creating restrained photography-and-watercolor editorial compositions.
 
-This version emphasizes small abstract motifs, generous negative space, transparent watercolor, simplified visual relationships, quiet typography, and a restrained editorial atmosphere.
+This version emphasizes deliberately tiny abstract motifs, expansive negative space, pale fragmented watercolor, simplified visual relationships, quiet typography, and a restrained editorial atmosphere.
 
 ## What It Does
 
@@ -20,9 +20,11 @@ The source photograph remains the only visual reference. The abstract panel is d
 - strict 1:1 upper and lower split
 - original photograph preserved in the upper half
 - warm ivory lower panel
-- small abstract motif and strong negative space
+- deliberately tiny abstract motif and 75–85% visual emptiness in the lower panel
 - transparent watercolor treatment
-- simplified subject representation
+- only 2–4 visual anchors from the source
+- light, fragmented, pale washes with incomplete edges
+- simplified subject representation with secondary information removed
 - no auxiliary construction lines or perspective guides
 - no large opaque color masses
 - one very small English title
