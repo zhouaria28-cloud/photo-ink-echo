@@ -1,4 +1,4 @@
 interface:
   display_name: "Photo Ink Echo"
-  short_description: "Create airy photo and watercolor editorials"
-  default_prompt: "Use $photo-ink-echo to transform this photograph into a restrained 9:16 editorial with a tiny, pale, lightly fragmented watercolor memory motif and expansive negative space."
+  short_description: "Create one-subject watercolor memory editorials"
+  default_prompt: "Use $photo-ink-echo to create a restrained 9:16 editorial with the untouched photo above and one clear primary subject plus only a few pale, incomplete supporting traces in a very small watercolor memory motif below."

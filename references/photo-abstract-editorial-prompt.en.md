@@ -1,103 +1,184 @@
-# Photo Abstract Editorial Prompt
+# Photo Ink Echo Production Prompt
 
-Create a vertical 9:16 editorial composition from the user-provided photograph using a strict 1:1 horizontal split.
+Create one vertical 9:16 editorial composition from one user-provided photograph. Use a strict horizontal 1:1 split.
 
-## Upper Half
+## Contents
 
-Preserve the original photograph as the only visual source.
+- Highest-Priority Visual Reference
+- Upper Half: Original Photograph
+- Memory Selection Logic
+- Lower Half: Very Small Watercolor Memory Motif
+- Hierarchy and Correct Meaning of Fragmented
+- Motif Scale, Watercolor Language, and Strict Prohibitions
+- Typography and Final Deletion Check
 
-Do not repaint the photograph, extend the scene, replace or invent objects, or stylize the photographic region.
+## Highest-Priority Visual Reference
 
-Crop only when necessary to fit the upper half while preserving the main subject, spatial relationships, and compositional rhythm.
+Inspect every image in assets/examples before generating.
 
-## Lower Half
+Treat those examples as the highest-priority reference for watercolor hierarchy, lightness, delicate incompleteness, motif scale, and surrounding silence.
 
-Use a clean warm ivory or soft off-white background with only a subtle fine-art watercolor-paper texture.
+Use the examples only as style evidence. Do not copy their subjects, layouts, palettes, or titles. The uploaded photograph remains the only content source.
 
-Preserve expansive negative space. Place a tiny, airy, lightly fragmented watercolor motif near the visual center. Keep every fragment inside one small invisible envelope rather than scattering marks across the panel.
+## Upper Half: Original Photograph
 
-## Abstraction
+Use the original uploaded photograph in the upper half.
 
-Derive the motif directly from the source photograph. Extract only the most meaningful relationships, such as:
+Allow only crop or reframe.
 
-- dominant silhouette
-- spatial hierarchy and structural rhythm
-- major color relationships
-- light and shadow
-- horizon, shoreline, or mountain ridge
-- architecture or canopy
-- vessel shape or floral structure
-- human gesture or object arrangement
+Do not repaint, stylize, reconstruct, retouch, extend, replace, or otherwise change any photographic content. Do not add, remove, or redraw people, objects, architecture, light, or environment.
 
-Retain approximately two to four visual anchors: one primary silhouette, gesture, or spatial axis plus one to three necessary color, rhythm, horizon, or reflection relationships. Do not recreate the full scene. Let recognition come from one decisive clue rather than descriptive completeness.
+## Memory Selection Logic
 
-## Watercolor Treatment
+Do not ask:
 
-Combine transparent watercolor, light ink wash, and contemporary minimal editorial design.
+> What is everything in this photograph?
 
-Use translucent pigment, soft washes, diluted color, subtle bleeding edges, restrained layering, and delicate dry-watercolor texture.
+Ask:
 
-Avoid:
+> What is the one thing the eye remembers first?
 
-- large opaque blocks
-- heavy paint or thick brush masses
+> What are the minimum secondary cues needed to preserve the memory of the scene?
+
+Select exactly one unmistakable primary subject.
+
+Select only two to four supporting cues. A supporting cue may be one horizon, reflection, gesture, color wash, shadow, shoreline, mast rhythm, or nearby object relationship.
+
+Keep the total information budget to approximately three to five visual relationships. Delete everything else.
+
+A tightly connected group may count as one primary subject only when the photograph clearly reads it as one unit. Do not use this exception to retain a crowd.
+
+## Lower Half: Very Small Watercolor Memory Motif
+
+Use a clean warm-ivory or soft off-white lower panel with only a barely visible fine-art watercolor-paper texture.
+
+Do not shrink and repaint the original photograph. Do not create a second complete illustration.
+
+Create only a very small watercolor memory motif containing:
+
+- one clear primary subject
+- two to four quiet supporting traces
+- large areas of silence around them
+
+Paint the primary subject first. Make it the clearest, most recognizable, and locally highest-contrast part of the motif.
+
+Render supporting cues noticeably lighter, paler, softer, less detailed, and less complete.
+
+Reduce background context to extremely faint color, wash, partial contour, reflection, or disappearing-edge evidence. Do not preserve a complete environment.
+
+## Hierarchy
+
+- Keep the primary subject readable at a glance.
+- Allow the primary subject to carry the only restrained dark or saturated accent.
+- Reduce opacity, contrast, edge completeness, and detail for every supporting cue.
+- Never give multiple elements equal visual weight.
+- Never let supporting cues compete with the primary subject.
+- Never let the background become a complete scene.
+
+## Correct Meaning of Fragmented
+
+Interpret fragmented as local interruption and selective absence, not blur, disorder, or weak subject recognition.
+
+Correct:
+
+- partially broken contours
+- secondary edges disappearing into paper
+- controlled gaps
+- unfinished pale layers
+- a few fragments clustered near the subject
+
+Incorrect:
+
+- an unclear primary subject
+- random dots
+- decorative splatter
+- unrelated scattered objects
+- visual noise
+- reduced recognition merely to appear fragmented
+
+Keep the primary subject clear.
+
+## Motif Scale and Negative Space
+
+Keep the watercolor motif very small. Treat the examples as the maximum acceptable information density, not as permission to enlarge or complete the scene.
+
+Aim for a compact envelope of approximately 25–38% of the canvas width and approximately 8–14% of the total canvas height. Keep actual painted coverage even sparser.
+
+Leave approximately 82–90% of the lower panel visually silent.
+
+Place the motif-and-title unit near the visual center of the lower half. Do not enlarge it to fill available space.
+
+When in doubt, make the motif smaller and remove more information.
+
+## Watercolor Language
+
+Emphasize:
+
+- light
+- fragmented
+- pale
+- airy
+- delicate
+- unfinished
+- transparent watercolor
+- soft disappearing edges
+- large negative space
+- quiet editorial composition
+
+Use transparent watercolor, diluted pigment, soft bleeding, occasional light ink, disappearing edges, incomplete color layers, and minimal dry-watercolor texture.
+
+Use only colors traceable to the source photograph. Select approximately two to four color families. Keep most color low-saturation, low-contrast, and highly transparent.
+
+## Strict Prohibitions
+
+Do not create:
+
+- full-scene watercolor rendering
+- miniature complete painting
+- large watercolor motif
+- too many objects
+- equal visual importance between elements
+- dense environment detail
+- heavy rendering
+- hard borders
+- rectangular illustration blocks
+- oval vignette
+- poster-like composition
+- realistic scene reconstruction
+- thick or opaque paint masses
 - harsh black outlines
-- construction lines or perspective guides
-- auxiliary geometry, grids, or technical sketching
-- dense decorative linework
-- realistic watercolor reconstruction
-- cartoon rendering
-- excessive detail or visual clutter
+- decorative splatter or scattered filler
+- auxiliary lines, perspective guides, grids, or annotations
+- cartoon treatment
 
-Do not add supporting diagrammatic lines behind or around the motif.
-
-## Light, Fragmented, Pale
-
-- Allow contours to remain open, interrupted, missing, bleeding, or partially dissolved.
-- Use a few pale fragments, wash remnants, and incomplete color layers around one central anchor.
-- Keep most color low-saturation, low-contrast, and highly transparent; reserve at most one darker accent.
-- Remove secondary scenery, repeated detail, literal texture, and redundant color.
-- Do not fill the empty area with random splatter, decorative dots, or scattered blocks.
-- If the motif reads as a complete miniature watercolor scene, simplify and fade it again.
-- Prefer absence over explanation and translucency over coverage.
-
-## Motif Scale
-
-Keep the motif deliberately tiny. Aim for an envelope approximately 25–35% of the canvas width and approximately 10–16% of the total canvas height. Rarely exceed 38% of the canvas width.
-
-Leave roughly 75–85% of the lower panel visually untouched. The result should resemble a faint visual memory, small art imprint, or watercolor echo rather than a second complete illustration.
-
-When uncertain, reduce the motif size and retain more empty space.
-
-## Color
-
-Use only colors traceable to the photograph. Select approximately two to four dominant or meaningful color families and render most of them paler and more transparent than the source.
-
-For quiet or solemn images, favor charcoal, dark brown, amber orange, muted blue, warm neutrals, and restrained accents. Do not automatically make purple dominant.
-
-For vivid images, allow richer color while preserving transparency and control. Do not introduce unrelated hues.
-
-## Atmosphere
-
-Follow the photograph's emotional tone: quiet, solemn, nostalgic, warm, luminous, cool, vivid, contemplative, restrained, or gentle. Do not impose the same mood or palette on every image.
+Do not place the lower motif inside a rectangle, oval wash, framed panel, badge, complete background shape, or poster-style graphic container.
 
 ## Typography
 
-Place one original poetic English title directly below the motif. Use two to five words and a clean minimalist thin sans-serif face.
+Place one original poetic English title directly below the motif. Use two to five words.
 
-Keep the typography very small, thin, understated, slightly letter-spaced, and close to the motif. Use dark grey, charcoal, muted brown, or another restrained source-derived color.
+Set it in a very small, very thin, modern minimalist sans-serif face with slightly increased letter spacing.
 
-The title and motif should read as one visual unit.
+Use charcoal, muted dark brown, or another restrained source-derived dark color.
 
-Do not generate additional text, subtitles, labels, metadata, signatures, watermarks, decorative symbols, or random characters.
+Do not generate any other text, random characters, subtitles, labels, captions, signatures, or watermarks.
 
-## Core Principles
+## Final Deletion Check
 
-1. The source photograph is the only content source.
-2. Preserve the photographic truth of the upper half.
-3. Make every major abstract element traceable to a real feature in the source image.
-4. Keep the motif deliberately tiny.
-5. Preserve roughly 75–85% visual emptiness in the lower panel.
-6. Do not use auxiliary lines.
-7. Avoid large heavy opaque color masses.
-8. Maintain a light, fragmented, pale, sparse, and refined editorial character.
+Before returning the result, verify:
+
+1. Does the upper half contain only the original photograph, changed solely by crop or reframe?
+2. Is there exactly one clear primary subject below?
+3. Are there only two to four supporting cues?
+4. Is the total information budget approximately three to five visual relationships?
+5. Are supporting cues visibly lighter, paler, and less complete than the primary subject?
+6. Has the environment been reduced to faint traces?
+7. Does the primary subject remain clear despite controlled fragmentation?
+8. Is the motif very small and surrounded by warm-ivory silence?
+9. Does the lower panel avoid every complete-scene, block, vignette, and poster-like treatment?
+
+If it looks like a small complete watercolor illustration, it contains too much information. Delete, fade, and reduce it again.
+
+If it looks like a clear but incomplete remembered fragment, it is correct.
+
+Return only the final composition.

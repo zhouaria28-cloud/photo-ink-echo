@@ -2,14 +2,14 @@
 
 A customized Codex Skill for creating restrained photography-and-watercolor editorial compositions.
 
-This version emphasizes deliberately tiny abstract motifs, expansive negative space, pale fragmented watercolor, simplified visual relationships, quiet typography, and a restrained editorial atmosphere.
+This version emphasizes one clear primary subject, a very small watercolor memory motif, expansive negative space, pale supporting traces, controlled fragmentation, quiet typography, and a restrained editorial atmosphere.
 
 ## What It Does
 
 The skill transforms a photograph into a vertical composition containing:
 
 - the original photograph
-- a minimal abstract watercolor panel
+- a very small watercolor memory motif with one clear primary subject
 - one poetic English title
 
 The source photograph remains the only visual reference. The abstract panel is derived from its real colors, spatial relationships, silhouette, structural rhythm, and visual hierarchy.
@@ -20,11 +20,13 @@ The source photograph remains the only visual reference. The abstract panel is d
 - strict 1:1 upper and lower split
 - original photograph preserved in the upper half
 - warm ivory lower panel
-- deliberately tiny abstract motif and 75–85% visual emptiness in the lower panel
+- one clear primary subject plus only 2–4 quiet supporting cues
+- approximately 3–5 total visual relationships
+- very small motif and approximately 82–90% visual silence in the lower panel
 - transparent watercolor treatment
-- only 2–4 visual anchors from the source
-- light, fragmented, pale washes with incomplete edges
-- simplified subject representation with secondary information removed
+- light, fragmented, pale washes with controlled incomplete edges
+- supporting elements visibly lighter and less complete than the primary subject
+- no full-scene watercolor rendering or miniature complete painting
 - no auxiliary construction lines or perspective guides
 - no large opaque color masses
 - one very small English title
@@ -87,11 +89,12 @@ photo-ink-echo/
 1. The uploaded photograph is the only visual source.
 2. Keep the photographic region faithful to the original.
 3. Make every major abstract element traceable to a real feature in the photograph.
-4. Keep the abstract motif small and visually restrained.
-5. Treat negative space as part of the composition.
-6. Exclude auxiliary lines and diagrammatic guides.
-7. Keep the watercolor treatment light and transparent.
-8. Keep typography minimal.
+4. Select exactly one primary subject and only 2–4 supporting cues.
+5. Keep the motif very small and incomplete while preserving clear subject recognition.
+6. Treat large warm-ivory negative space as part of the composition.
+7. Exclude full-scene reconstruction, auxiliary lines, blocks, vignettes, and poster-like treatments.
+8. Keep the watercolor light, transparent, delicate, and unfinished.
+9. Keep typography minimal.
 
 ## Privacy
 
